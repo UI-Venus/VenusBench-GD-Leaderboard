@@ -1,0 +1,488 @@
+{
+  "Qwen2.5-VL-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 58.14,
+              "visual": 61.26,
+              "spatial": 53.06,
+              "avg": 57.39
+          },
+          "advanced": {
+              "reasoning": 14.72,
+              "functional": 32.0,
+              "refusal": 18.11,
+              "avg": 20.32
+          },
+          "overall": 41.12
+      }
+  },
+  "Qwen2.5-VL-72B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 71.78,
+              "visual": 86.77,
+              "spatial": 73.18,
+              "avg": 75.83
+          },
+          "advanced": {
+              "reasoning": 31.44,
+              "functional": 50.14,
+              "refusal": 78.11,
+              "avg": 51.79
+          },
+          "overall": 65.28
+      }
+  },
+  "Qwen3-VL-4B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 69.77,
+              "visual": 78.78,
+              "spatial": 71.72,
+              "avg": 72.54
+          },
+          "advanced": {
+              "reasoning": 25.38,
+              "functional": 55.43,
+              "refusal": 31.55,
+              "avg": 35.2
+          },
+          "overall": 56.15
+      }
+  },
+  "Qwen3-VL-8B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 73.48,
+              "visual": 83.31,
+              "spatial": 77.16,
+              "avg": 76.96
+          },
+          "advanced": {
+              "reasoning": 24.75,
+              "functional": 47.71,
+              "refusal": 63.78,
+              "avg": 43.66
+          },
+          "overall": 62.34
+      }
+  },
+  "Qwen3-VL-30B-A3B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 76.24,
+              "visual": 86.53,
+              "spatial": 77.45,
+              "avg": 79.1
+          },
+          "advanced": {
+              "reasoning": 30.17,
+              "functional": 61.86,
+              "refusal": 25.56,
+              "avg": 36.83
+          },
+          "overall": 60.54
+      }
+  },
+  "InternVL2.5-8B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 13.76,
+              "visual": 18.24,
+              "spatial": 14.48,
+              "avg": 15.06
+          },
+          "advanced": {
+              "reasoning": 7.05,
+              "functional": 11.71,
+              "refusal": 0.33,
+              "avg": 6.02
+          },
+          "overall": 11.09
+      }
+  },
+  "InternVL3.5-8B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 52.48,
+              "visual": 57.93,
+              "spatial": 53.84,
+              "avg": 54.21
+          },
+          "advanced": {
+              "reasoning": 23.4,
+              "functional": 41.71,
+              "refusal": 16.67,
+              "avg": 25.89
+          },
+          "overall": 41.78
+      }
+  },
+  "InternVL3.5-30B-A3B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 59.21,
+              "visual": 59.59,
+              "spatial": 58.02,
+              "avg": 58.95
+          },
+          "advanced": {
+              "reasoning": 22.76,
+              "functional": 45.57,
+              "refusal": 16.44,
+              "avg": 26.56
+          },
+          "overall": 44.73
+      }
+  },
+  "MiniCPM-V4.5-8B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 22.31,
+              "visual": 20.62,
+              "spatial": 11.95,
+              "avg": 18.82
+          },
+          "advanced": {
+              "reasoning": 1.72,
+              "functional": 7.29,
+              "refusal": 16.78,
+              "avg": 8.17
+          },
+          "overall": 14.14
+      }
+  },
+  "UI-TARS-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 54.62,
+              "visual": 67.58,
+              "spatial": 55.78,
+              "avg": 58.11
+          },
+          "advanced": {
+              "reasoning": 17.98,
+              "functional": 33.71,
+              "refusal": 0.0,
+              "avg": 16.07
+          },
+          "overall": 39.65
+      }
+  },
+  "UI-TARS-72B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 59.65,
+              "visual": 79.14,
+              "spatial": 68.32,
+              "avg": 66.96
+          },
+          "advanced": {
+              "reasoning": 32.16,
+              "functional": 47.0,
+              "refusal": 0.0,
+              "avg": 25.31
+          },
+          "overall": 48.67
+      }
+  },
+  "UGround-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 55.06,
+              "visual": 68.06,
+              "spatial": 61.03,
+              "avg": 59.99
+          },
+          "advanced": {
+              "reasoning": 13.37,
+              "functional": 38.86,
+              "refusal": 0.0,
+              "avg": 15.51
+          },
+          "overall": 40.46
+      }
+  },
+  "Jedi-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 51.54,
+              "visual": 60.55,
+              "spatial": 55.1,
+              "avg": 54.78
+          },
+          "advanced": {
+              "reasoning": 31.04,
+              "functional": 54.0,
+              "refusal": 11.0,
+              "avg": 30.31
+          },
+          "overall": 44.04
+      }
+  },
+  "OS-Atlas-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 42.68,
+              "visual": 35.64,
+              "spatial": 34.11,
+              "avg": 38.42
+          },
+          "advanced": {
+              "reasoning": 11.74,
+              "functional": 25.86,
+              "refusal": 5.44,
+              "avg": 13.29
+          },
+          "overall": 27.38
+      }
+  },
+  "Aguvis-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 34.76,
+              "visual": 36.0,
+              "spatial": 34.69,
+              "avg": 35.04
+          },
+          "advanced": {
+              "reasoning": 11.92,
+              "functional": 30.57,
+              "refusal": 0.0,
+              "avg": 12.78
+          },
+          "overall": 25.27
+      }
+  },
+  "CogAgent-9B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 21.06,
+              "visual": 24.67,
+              "spatial": 24.49,
+              "avg": 22.95
+          },
+          "advanced": {
+              "reasoning": 7.68,
+              "functional": 31.0,
+              "refusal": 0.0,
+              "avg": 11.16
+          },
+          "overall": 17.77
+      }
+  },
+  "OpenCUA-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 62.23,
+              "visual": 84.39,
+              "spatial": 67.44,
+              "avg": 69.15
+          },
+          "advanced": {
+              "reasoning": 21.32,
+              "functional": 49.14,
+              "refusal": 0.0,
+              "avg": 21.43
+          },
+          "overall": 48.2
+      }
+  },
+  "OpenCUA-32B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 65.49,
+              "visual": 78.55,
+              "spatial": 68.8,
+              "avg": 69.64
+          },
+          "advanced": {
+              "reasoning": 29.09,
+              "functional": 51.0,
+              "refusal": 0.0,
+              "avg": 25.08
+          },
+          "overall": 50.08
+      }
+  },
+  "SE-GUI-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 60.15,
+              "visual": 68.53,
+              "spatial": 59.28,
+              "avg": 61.93
+          },
+          "advanced": {
+              "reasoning": 14.36,
+              "functional": 45.14,
+              "refusal": 10.56,
+              "avg": 21.06
+          },
+          "overall": 43.98
+      }
+  },
+  "GUI-G-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 68.07,
+              "visual": 80.33,
+              "spatial": 71.33,
+              "avg": 72.02
+          },
+          "advanced": {
+              "reasoning": 23.49,
+              "functional": 51.43,
+              "refusal": 0.0,
+              "avg": 22.9
+          },
+          "overall": 50.46
+      }
+  },
+  "GTA1-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 63.73,
+              "visual": 76.64,
+              "spatial": 57.05,
+              "avg": 64.87
+          },
+          "advanced": {
+              "reasoning": 23.31,
+              "functional": 51.14,
+              "refusal": 0.0,
+              "avg": 22.75
+          },
+          "overall": 46.38
+      }
+  },
+  "GTA1-32B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 75.36,
+              "visual": 88.08,
+              "spatial": 76.77,
+              "avg": 78.87
+          },
+          "advanced": {
+              "reasoning": 38.84,
+              "functional": 67.14,
+              "refusal": 0.0,
+              "avg": 33.25
+          },
+          "overall": 58.84
+      }
+  },
+  "UI-TARS-1.5-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 56.57,
+              "visual": 71.16,
+              "spatial": 53.16,
+              "avg": 59.09
+          },
+          "advanced": {
+              "reasoning": 17.89,
+              "functional": 37.57,
+              "refusal": 0.22,
+              "avg": 17.1
+          },
+          "overall": 40.65
+      }
+  },
+  "UI-Venus-Ground-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 64.3,
+              "visual": 78.78,
+              "spatial": 67.15,
+              "avg": 68.66
+          },
+          "advanced": {
+              "reasoning": 24.39,
+              "functional": 53.85,
+              "refusal": 0.0,
+              "avg": 23.9
+          },
+          "overall": 49.01
+      }
+  },
+  "UI-Venus-Ground-72B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 81.58,
+              "visual": 91.3,
+              "spatial": 78.81,
+              "avg": 83.12
+          },
+          "advanced": {
+              "reasoning": 46.16,
+              "functional": 68.86,
+              "refusal": 51.33,
+              "avg": 53.75
+          },
+          "overall": 70.23
+      }
+  },
+  "Holo1.5-7B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 62.98,
+              "visual": 80.21,
+              "spatial": 74.34,
+              "avg": 70.54
+          },
+          "advanced": {
+              "reasoning": 28.91,
+              "functional": 55.0,
+              "refusal": 0.0,
+              "avg": 26.04
+          },
+          "overall": 51.0
+      }
+  },
+  "Holo1.5-72B": {
+      "link": "",
+      "results": {
+          "basic": {
+              "element": 81.77,
+              "visual": 92.01,
+              "spatial": 84.84,
+              "avg": 85.17
+          },
+          "advanced": {
+              "reasoning": 40.38,
+              "functional": 69.43,
+              "refusal": 0.0,
+              "avg": 34.47
+          },
+          "overall": 62.91
+      }
+  }
+}

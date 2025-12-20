@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary Meta Tags (Synced with VenusBench-GD-Project) -->
+  <meta name="title"
+    content="VenusBench-GD Leaderboard: A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks">
+  <meta name="description"
+    content="VenusBench-GD addresses the limitations of existing GUI grounding benchmarks by introducing a large-scale, bilingual, and cross-platform evaluation framework that utilizes a rigorous high-quality data construction pipeline. The study proposes a novel hierarchical taxonomy encompassing six subtasks across basic and advanced categories.">
+  <meta name="keywords"
+    content="GUI Grounding, GUI Agents, Benchmark Evaluation, Multimodal Large Language Models, User Interface Understanding, Visual Grounding, Hierarchical Taxonomy, Vision-Language Models">
+  <meta name="author"
+    content="Beitong Zhou, Zhexiao Huang, Yuan Guo, Zhangxuan Gu, Tianyu Xia, Zichen Luo, Fei Tang, Dehan Kong, Yanyi Shang, Suling Ou, Zhenlin Guo, Changhua Meng, Shuheng Shen">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AntGroup inclusionAI">
+  <meta property="og:title"
+    content="VenusBench-GD Leaderboard: A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks">
+  <meta property="og:description"
+    content="VenusBench-GD addresses the limitations of existing GUI grounding benchmarks by introducing a large-scale, bilingual, and cross-platform evaluation framework.">
+  <meta property="og:url" content="https://ui-venus.github.io/VenusBench-GD-Leaderboard/">
+  <meta property="og:image" content="https://ui-venus.github.io/VenusBench-GD/static/images/framework.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@inclusionAI">
+  <meta name="twitter:title"
+    content="VenusBench-GD Leaderboard: A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks">
+  <meta name="twitter:description"
+    content="A large-scale, bilingual, and cross-platform evaluation framework for GUI grounding.">
+  <meta name="twitter:image" content="https://ui-venus.github.io/VenusBench-GD/static/images/framework.png">
+
+  <!-- Academic/Research Specific -->
+  <meta name="citation_title"
+    content="VenusBench-GD: A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks">
+  <meta name="citation_author" content="Zhou, Beitong">
+  <meta name="citation_author" content="Huang, Zhexiao">
+  <meta name="citation_author" content="Guo, Yuan">
+  <meta name="citation_author" content="Gu, Zhangxuan">
+  <meta name="citation_author" content="Xia, Tianyu">
+  <meta name="citation_author" content="Luo, Zichen">
+  <meta name="citation_author" content="Tang, Fei">
+  <meta name="citation_author" content="Kong, Dehan">
+  <meta name="citation_author" content="Shang, Yanyi">
+  <meta name="citation_author" content="Ou, Suling">
+  <meta name="citation_author" content="Guo, Zhenlin">
+  <meta name="citation_author" content="Meng, Changhua">
+  <meta name="citation_author" content="Shen, Shuheng">
+  <meta name="citation_publication_date" content="2025">
+  <meta name="citation_conference_title" content="arXiv">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2512.16501">
+
+  <title>VenusBench-GD Leaderboard 🏆</title>
+
+  <link rel="icon" type="image/x-icon" href="ui-venus-logo.ico">
+  
+  <!-- Bulma and CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="style.css?v=1.0.1">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- More Works Dropdown -->
+  <div class="more-works-container">
+    <button class="more-works-btn" id="more-works-btn" title="View More Works from Our Team">
+      <i class="fas fa-flask"></i>
+      More Works
+      <i class="fas fa-chevron-down dropdown-arrow"></i>
+    </button>
+    <div class="more-works-dropdown" id="moreWorksDropdown">
+      <div class="dropdown-header">
+        <h4>More Works from Our Team</h4>
+        <button class="close-btn" id="close-works-btn">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="works-list">
+        <a href="https://arxiv.org/abs/2508.10833" class="work-item" target="_blank">
+          <div class="work-info">
+            <h5>UI-Venus Technical Report: Building High-performance UI Agents with RFT</h5>
+            <p>UI-Venus is a new, SOTA open-source native UI agent leveraging Qwen2.5-VL and RFT to deliver top performance in UI grounding and navigation.</p>
+            <span class="work-venue">arXiv 2025</span>
+          </div>
+          <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+              <div class="column has-text-centered">
+                <div class="is-flex is-justify-content-center is-align-items-center mb-5">
+                  <img src="./ui-venus-logo.png" alt="VenusBench-GD Logo" style="height: 3.5rem; width: auto;" class="mr-4">
+                  <h1 class="title is-1 publication-title" style="margin-bottom: 0 !important; line-height: 1;">VenusBench-GD Leaderboard 🏆</h1>
+                </div>
+
+              <div class="is-size-5 publication-authors">
+                <span class="author-block">Venus Team, Ant Group</span>
+              </div>
+
+              <div class="is-size-6 has-text-centered mt-4">
+                <p class="has-text-grey-dark"><i>A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks</i></p>
+              </div>
+
+              <div class="column has-text-centered">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a href="https://github.com/inclusionAI/UI-Venus" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fab fa-github"></i>
+                      </span>
+                      <span>Github</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="https://arxiv.org/pdf/2512.16501" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="fas fa-file-pdf"></i>
+                      </span>
+                      <span>Paper</span>
+                    </a>
+                  </span>
+
+                  <span class="link-block">
+                    <a href="https://huggingface.co/datasets/inclusionAI/VenusBench-GD" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon" style="vertical-align: middle; font-size: 20px;">🤗</span>
+                      <span>Dataset</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="section">
+      <div class="container is-max-widescreen">
+        <div class="box leaderboard-box">
+          <!-- Leaderboard Table -->
+          <div class="table-container">
+            <table id="plused" class="table is-fullwidth is-striped is-hoverable">
+              <!-- Table content will be injected by leaderboard.js -->
+            </table>
+          </div>
+        </div>
+
+        <!-- Notes -->
+        <div class="box notes-box mt-6">
+          <h3 class="title is-4">📝 Notes</h3>
+          <ul class="content">
+            <li>Micro-average numbers are reported.</li>
+            <li>Please <a href="mailto:zhoubeitong.zbt@antgroup.com">contact us</a>(zhoubeitong.zbt@antgroup.com) for result submission.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Citation -->
+    <section class="section" id="Citation">
+      <div class="container is-max-desktop">
+        <h3 class="title is-4 has-text-centered">📜 Citation</h3>
+        <div class="box citation-box">
+          <pre><code>@misc{zhou2025venusbenchgdcomprehensivemultiplatformgui,
+      title={VenusBench-GD: A Comprehensive Multi-Platform GUI Benchmark for Diverse Grounding Tasks}, 
+      author={Beitong Zhou and Zhexiao Huang and Yuan Guo and Zhangxuan Gu and Tianyu Xia and Zichen Luo and Fei Tang and Dehan Kong and Yanyi Shang and Suling Ou and Zhenlin Guo and Changhua Meng and Shuheng Shen},
+      year={2025},
+      eprint={2512.16501},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2512.16501}, 
+}</code></pre>
+        </div>
+        
+        <div class="content has-text-centered mt-6">
+          <p>Last updated on: Dec 20, 2025</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aknowledgements -->
+    <section class="section" id="Citation">
+        <div class="container is-max-desktop">
+          <h3 class="title is-4 has-text-centered">🙏 Acknowledgements</h3>
+          
+          <div class="content has-text-centered mt-6">
+            <p><strong>We would like to thank the following individuals for their contributions and support:</strong></p>
+            <p>Yang Ding, Yan Wu, Dawei Xiong, Guizong Zhang, Hong Zhou, Zhijun Zou, Xin Sun, Yue Ma, Wenzhe Kou, Meng Dou, Na Wang, Pengyan Wei, and Yudeng Pan.</p>
+          </div>
+        </div>
+      </section>
+  
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="content has-text-centered">
+        <p>
+          This website is built for <strong>VenusBench-GD</strong>. 
+          The design is adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="leaderboard.js?v=1.0.1"></script>
+  <script>
+    // More Works Dropdown Logic
+    const moreWorksBtn = document.getElementById('more-works-btn');
+    const closeWorksBtn = document.getElementById('close-works-btn');
+    const moreWorksDropdown = document.getElementById('moreWorksDropdown');
+
+    function toggleMoreWorks() {
+      moreWorksDropdown.classList.toggle('show');
+      moreWorksBtn.classList.toggle('active');
+    }
+
+    moreWorksBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleMoreWorks();
+    });
+
+    closeWorksBtn.addEventListener('click', toggleMoreWorks);
+
+    document.addEventListener('click', (e) => {
+      if (!moreWorksDropdown.contains(e.target) && !moreWorksBtn.contains(e.target)) {
+        moreWorksDropdown.classList.remove('show');
+        moreWorksBtn.classList.remove('active');
+      }
+    });
+  </script>
+</body>
+
+</html>
